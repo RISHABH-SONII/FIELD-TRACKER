@@ -35,9 +35,10 @@ Field agents frequently operate in areas with unstable, slow, or completely unav
 | :---: | :---: | :---: |
 | *Placeholder: Add screenshot* | *Placeholder: Add screenshot* | *Placeholder: Add screenshot* |
 
-### Screen Recording
+### Demo & Downloads
 
-- *Placeholder: Add screen recording link here*
+- **Screen Recording:** [Watch App Demo](https://drive.google.com/file/d/1XWHVJqtZLYjeD3UC-ePO27cY3BHuUlBv/view?usp=sharing)
+- **Android Debug APK:** [Download FieldTrack APK](https://drive.google.com/file/d/15It-LlA1j-3R8ol0ik3BeZ7YJs4Xvq--/view?usp=sharing)
 
 ---
 
