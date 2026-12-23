@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "published": true,
+  "featured": true,
+  "slug": "field-tracker",
+  "title": "FieldTrack — Offline-First Shop Visit Tracker",
+  "category": "Mobile App",
+  "description": "An offline-first Flutter shop visit tracker for field agents featuring SQLite persistence, automatic connectivity-based sync, exponential-backoff retries, and local photo attachments.",
+  "detailedDescription": "FieldTrack is a production-style offline-first mobile application built with Flutter and GetX for field sales and merchandising agents operating in areas with unreliable mobile data. Every shop visit is persisted immediately to a local SQLite database as the source of truth before any network operation is attempted, ensuring zero data loss when connectivity drops or the app restarts. A dedicated SyncService monitors device connectivity via connectivity_plus, prevents concurrent duplicate uploads, handles configurable mock API failures with exponential backoff, and exposes manual sync and individual retry controls.",
+  "platforms": [
+    "Android",
+    "iOS"
+  ],
+  "technologies": [
+    "Flutter",
+    "Dart",
+    "GetX",
+    "SQLite (sqflite)",
+    "connectivity_plus",
+    "image_picker",
+    "path_provider",
+    "intl",
+    "uuid"
+  ],
+  "features": [
+    "Offline-first visit logging with immediate SQLite persistence and zero data loss",
+    "Today's Visits dashboard with live Online/Offline status pill, connectivity banner, and 4-metric summary grid (Total, Synced, Pending, Failed)",
+    "4-state synchronization lifecycle (Pending, Syncing, Synced, Failed) with automatic launch, reconnection, and periodic foreground sync",
+    "Manual Sync Now, individual Retry actions, and exponential backoff for failed uploads",
+    "Shop front photo capture via camera or gallery stored persistently in the app documents directory",
+    "In-app Sync & Network Simulation sheet to test offline mode and mock API failure scenarios"
+  ],
+  "coverImage": "images/cover.webp",
+  "heroImages": [
+    "images/splash.webp",
+    "images/fieldtrack_synced_visit.webp",
+    "images/fieldtrack_log_visit.webp"
+  ],
+  "galleryImages": [
+    "images/cover.webp",
+    "images/splash.webp",
+    "images/fieldtrack_mobile.webp",
+    "images/fieldtrack_synced_visit.webp",
+    "images/fieldtrack_offline_dashboard.webp",
+    "images/fieldtrack_log_visit.webp",
+    "images/fieldtrack_visit_photo.webp",
+    "images/fieldtrack_network_simulation.webp"
+  ],
+  "imageDescriptions": {
+    "images/cover.webp": "Cover banner for FieldTrack (Every Visit Counts), showcasing the app's offline-first identity, Material 3 mobile screens, and core field visit tracking workflow.",
+    "images/splash.webp": "The branded FieldTrack launch splash screen featuring a deep navy gradient backdrop, storefront emblem, route pin graphic, and layered blue-to-purple waves before transitioning into the Today's Visits dashboard.",
+    "images/fieldtrack_mobile.webp": "Mobile showcase for FieldTrack (Every Visit Counts), highlighting its Material 3 navy-and-slate mobile interface designed for field agents. Displays the offline-first Today's Visits dashboard and synchronization status badges.",
+    "images/fieldtrack_synced_visit.webp": "The Today's Visits dashboard in online mode showing a time-aware greeting, formatted date, live Online indicator pill, and 4-tile summary metrics (Total, Synced, Pending, Failed). Logged shop visits display outcome tags, timestamps, notes, and green Synced status badges.",
+    "images/fieldtrack_offline_dashboard.webp": "The Today's Visits dashboard in offline mode featuring the amber Offline status pill and offline persistence banner. Visits logged without connectivity remain safely stored in SQLite with Pending status badges until the network returns.",
+    "images/fieldtrack_log_visit.webp": "The Log New Visit form with inline validation for required shop name and selectable VisitOutcome chips, optional multiline notes, and local-only camera or gallery photo attachment. Submitting saves the record immediately to SQLite without waiting for network connectivity.",
+    "images/fieldtrack_visit_photo.webp": "The Log New Visit form and Visit Details view showing a locally captured shop front photo stored persistently in the app documents directory. Photos can be previewed, retaken, or removed completely offline and survive app restarts.",
+    "images/fieldtrack_network_simulation.webp": "The Sync & Network Simulation bottom sheet accessible from the dashboard header, allowing reviewers to toggle Simulated Offline Mode and switch MockVisitApi failure modes (Always Succeed, Simulate Server Outage, Fail on Keyword, and Intermittent Failures)."
+  },
+  "displayOrder": 1,
+  "links": {
+    "live": null,
+    "demo": "https://drive.google.com/file/d/1py2YKKBRWU2P0OVFer-wTBRqaT0B-9F-/view?usp=sharing",
+    "playStore": null,
+    "appStore": null,
+    "github": "https://github.com/RISHABH-SONII/Field-Tracker"
+  }
+}
+

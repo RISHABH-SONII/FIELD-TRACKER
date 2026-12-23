@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:get/get.dart';
 import 'package:log_visit/app/app.dart';
+import 'package:log_visit/app/routes/app_routes.dart';
 import 'package:log_visit/core/services/connectivity_service.dart';
 import 'package:log_visit/core/services/photo_storage_service.dart';
 import 'package:log_visit/features/sync/services/mock_visit_api.dart';
@@ -155,7 +156,9 @@ void main() {
   testWidgets('renders empty state, validates form, and saves visit', (
     WidgetTester tester,
   ) async {
-    await tester.pumpWidget(const FieldTrackApp());
+    await tester.pumpWidget(
+      const FieldTrackApp(initialRoute: AppRoutes.todaysVisits),
+    );
     await tester.pumpAndSettle();
 
     expect(find.text('FieldTrack'), findsOneWidget);
